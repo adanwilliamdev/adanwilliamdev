@@ -14,7 +14,7 @@ Meu foco está em desenvolver soluções que vão além do CRUD: regras de negó
 
 - 5+ anos de experiência em infraestrutura, redes e operações NOC.
 - 12.500+ clientes em ambientes monitorados.
-- 11 projetos públicos no GitHub.
+- 14 projetos públicos no GitHub.
 - Experiência com ambientes críticos e monitoramento 24/7.
 - Foco em desenvolvimento Backend com Java e Spring Boot.
 
