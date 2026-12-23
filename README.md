@@ -14,7 +14,6 @@ Meu foco está em desenvolver soluções que vão além do CRUD: regras de negó
 
 - 5+ anos de experiência em infraestrutura, redes e operações NOC.
 - 12.500+ clientes em ambientes monitorados.
-- 30+ repositórios públicos no GitHub, com foco em Java e Spring Boot.
 - Experiência com ambientes críticos e monitoramento 24/7.
 - Foco em desenvolvimento Backend com Java e Spring Boot.
 
@@ -53,99 +52,61 @@ Meu foco está em desenvolver soluções que vão além do CRUD: regras de negó
 
 **Experiência complementar**
 
-React · Python · FastAPI · scikit-learn · Node.js · Express · Prisma · TypeScript · Spring Cloud · Spring AI · WebSocket/STOMP · Vaadin
+React · TypeScript · Node.js · Python · FastAPI · WebSocket · Vaadin
 
 ---
 
 ## Projetos em destaque
 
-Projetos desenvolvidos para explorar problemas reais de engenharia de software, com atenção especial à consistência de dados, segurança, concorrência e qualidade de código.
+Projetos que exploram problemas reais de engenharia: consistência de dados, segurança, concorrência e qualidade de código.
 
-### 01. FinPay
-
-[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/adanwilliamdev/finpay)
-
-Plataforma full stack de carteira digital com ledger transacional: depósitos, saques, transferências e reversão de operações.
-
-- Locks pessimista e otimista, com carteiras travadas em ordem de ID para evitar deadlock.
-- Idempotência via `Idempotency-Key`, gravada na mesma transação que move o dinheiro.
-- Sessão em cookies `httpOnly`, access token JWT curto e refresh token rotativo com detecção de reuso.
-- Proteção CSRF, bloqueio progressivo de login e rate limit com Redis.
-- Testes de integração com PostgreSQL real (Testcontainers), incluindo concorrência, e CI com GitHub Actions.
-
-`Java 21` `Spring Boot 3.5` `Spring Security` `PostgreSQL` `Redis` `Flyway` `React` `Testcontainers` `Docker`
-
-### 02. AWOS SaaS
-
-[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/adanwilliamdev/awos-saas)
-
-API SaaS multi-tenant com isolamento de dados por schema no PostgreSQL.
-
-- Um schema por tenant, com migrations Flyway independentes.
-- Tenant resolvido pelo JWT, sem troca de contexto via header em sessão autenticada.
-- RBAC com três papéis e planos FREE, PRO e ENTERPRISE com limites verificados com `SELECT ... FOR UPDATE`.
-- Refresh token com rotação e revogação de sessões ao detectar reuso.
-- Auditoria transacional, erros no padrão RFC 9457 e métricas Prometheus.
-
-`Java 21` `Spring Boot 4` `Hibernate multi-tenant` `PostgreSQL` `Flyway` `Testcontainers` `Prometheus` `Docker`
-
-### 03. OrbNOC
+### 01. OrbNOC
 
 [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/adanwilliamdev/OrbNOC)
 
-Plataforma de monitoramento de redes em tempo real, inspirada na minha experiência profissional em operações NOC.
+Monitoramento de redes em tempo real, inspirado na minha experiência em NOC: ICMP e TCP com tolerância a falhas consecutivas, WebSocket, alertas, SLA e wallboard.
 
-- Monitoramento ICMP e TCP com tolerância a falhas consecutivas.
-- Atualizações em tempo real via WebSocket.
-- Painel operacional, mapa de dispositivos e wallboard NOC.
-- Alertas de indisponibilidade, recuperação e SLA.
-- Relatórios de SLA em CSV e Excel.
-- Diagnósticos com ping, traceroute, DNS e verificação de portas.
-- Autenticação Argon2, JWT em cookie httpOnly e proteção CSRF.
+`Java 21` `Spring Boot 4.1` `PostgreSQL` `Flyway` `WebSocket` `Docker`
 
-`Java 21` `Spring Boot 4.1` `PostgreSQL` `Flyway` `WebSocket` `Apache POI` `Docker`
+### 02. FinPay
 
-### 04. Ticketing System
+[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/adanwilliamdev/finpay)
+
+Carteira digital com ledger transacional: locks pessimista e otimista, idempotência, refresh token rotativo e testes com Testcontainers.
+
+`Java 21` `Spring Boot 3.5` `PostgreSQL` `Redis` `Flyway` `React` `Docker`
+
+### 03. Ticketing System
 
 [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/adanwilliamdev/ticketing-system)
 
-Sistema de reservas e pagamentos inspirado em plataformas de venda de ingressos, com foco em alta concorrência.
+Reserva de ingressos sob concorrência: lock pessimista, lock distribuído com Redis, reservas temporárias e pagamentos idempotentes.
 
-- Lock pessimista no banco de dados.
-- Lock distribuído com Redisson e Redis.
-- Reservas temporárias com expiração automática.
-- Idempotência no processamento de pagamentos.
-- Testes de expiração, idempotência e falhas de gateway.
+`Java 21` `Spring Boot` `PostgreSQL` `Redis` `Flyway` `JUnit 5` `Docker`
 
-`Java 21` `Spring Boot` `PostgreSQL` `Redis` `Flyway` `JUnit 5` `Mockito` `Docker`
+### 04. Baia
 
-### 05. AWOS Bank
+[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/adanwilliamdev/baia)
 
-[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/adanwilliamdev/awosbank)
+API SaaS multi-tenant de projetos e tarefas, com um schema PostgreSQL por organização, planos com limites e auditoria transacional.
 
-Internet Banking com dashboard financeiro, extrato com filtros e gerenciamento de chaves PIX.
+`Java 21` `Spring Boot 4` `PostgreSQL` `Flyway` `Testcontainers` `Docker`
 
-- Auditoria append-only com triggers PostgreSQL, bloqueando alterações e registrando tentativas de modificação.
-- Testes de concorrência em transferências financeiras.
-- Testcontainers com PostgreSQL real.
-- Cobertura de testes com JaCoCo.
-- Pipeline CI/CD com GitHub Actions e publicação de imagens no GHCR.
+### 05. Burger & Pizza House
 
-`Java 17` `Spring Boot` `Spring Security` `PostgreSQL` `Flyway` `Testcontainers` `Docker`
+[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/adanwilliamdev/Burger-Pizza-House)
 
-### 06. Torque Gestão
+ERP de hamburgueria e pizzaria: pedidos, receitas, estoque auditável, pagamentos e caixa.
 
-[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/adanwilliamdev/Torque_Gestao)
+`Java 21` `Spring Boot 4.1` `PostgreSQL` `Redis` `Flyway` `Docker`
 
-Sistema de gestão de oficinas mecânicas com clientes, veículos, orçamentos, ordens de serviço e controle de estoque.
+### 06. Geo-Explorer
 
-- Fluxo de estados controlado para ordens de serviço.
-- Perfis de acesso: administrador, gerente, recepção e mecânico.
-- Controle de concorrência otimista no estoque.
-- JWT com refresh token rotativo e proteção CSRF.
-- Testes de integração com Testcontainers.
+[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/adanwilliamdev/Geo-Explorer)
 
-`Java 21` `Spring Boot` `Spring Security` `PostgreSQL` `Flyway` `Testcontainers` `Docker`
+Servidor MCP para trilhas de aprendizagem, com quizzes corrigidos no servidor e certificados assinados e verificáveis.
+
+`TypeScript` `Node.js` `MCP` `Jest` `Docker`
 
 ---
 
@@ -153,23 +114,9 @@ Sistema de gestão de oficinas mecânicas com clientes, veículos, orçamentos, 
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [Uptime SaaS](https://github.com/adanwilliamdev/uptime-saas) | Monitoramento de disponibilidade de APIs com threads virtuais, anti-flapping, incidentes automáticos, alertas por webhook e e-mail e página de status pública. | Java 21, Spring Boot, Vaadin |
-| [SVA · Sua Vaga Aqui](https://github.com/adanwilliamdev/sva-platform) | Plataforma de recrutamento com matching entre currículo e vaga por TF-IDF e similaridade de cosseno. | Java 21, JDBC, PostgreSQL |
-| [Dashboard Analytics](https://github.com/adanwilliamdev/Dashboard_Analytics) | Análise de finanças pessoais com orçamentos, previsão de gastos, detecção de anomalias e relatórios em Excel e PDF. | Java 21, Spring Boot, Redis |
-| [TaskFlow](https://github.com/adanwilliamdev/task-management) | Arquitetura de microsserviços com API Gateway, Eureka, autenticação, usuários, tarefas e notificações. | Java, Spring Cloud, Eureka |
-| [Itaú Java AI Order System](https://github.com/adanwilliamdev/itau-java-ai-order-system) | Sistema de pedidos com State, Strategy, Observer, Chain of Responsibility e comandos de voz. | Java, Spring AI |
-| [Study Planner](https://github.com/adanwilliamdev/study-planner) | Gerenciador de estudos com cronograma, Pomodoro, notificações em tempo real e JWT. | Spring Boot, WebSocket |
-
----
-
-## Inteligência Artificial, Dados & MCP
-
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| [Detecção de Fraude](https://github.com/adanwilliamdev/deteccao_fraude_transacoes) | Pipeline de ML de ponta a ponta com features por cartão sem vazamento, split temporal, limiar por custo de negócio e monitoramento de drift. | Python, scikit-learn |
-| [Real Estate Monitor](https://github.com/adanwilliamdev/real-estate-monitor) | Inteligência de mercado imobiliário com histórico por anúncio, dias no mercado e análise de preços com ML. | Python, FastAPI, Streamlit |
-| [Geo-Explorer](https://github.com/adanwilliamdev/Geo-Explorer) | Servidor MCP com ferramentas para trilhas de aprendizagem, desafios e certificados. | TypeScript, MCP |
-| [LivroCerto](https://github.com/adanwilliamdev/assistente-virtual-ia) | Assistente de recomendação de livros fundamentado em uma base de conhecimento própria. | Python, Claude API |
+| [Carranca Bank](https://github.com/adanwilliamdev/carranca-bank) | Internet banking de estudo com PIX, idempotência e auditoria append-only. | Java 17, Spring Boot |
+| [Farol](https://github.com/adanwilliamdev/farol) | Monitoramento de sites e APIs com incidentes automáticos e página de status. | Java 21, Vaadin |
+| [SVA · Sua Vaga Aqui](https://github.com/adanwilliamdev/sva-platform) | Matching entre currículo e vaga por TF-IDF e similaridade de cosseno. | Java 21, JDBC |
 
 ---
 
