@@ -17,7 +17,7 @@ Passei mais de 5 anos em **infraestrutura, redes e NOC (N2/N3)** em um provedor 
 
 <img src="assets/stack.svg" width="100%" alt="Java, Spring Boot, Spring Security, JPA, Maven, PostgreSQL, Redis, Flyway, Docker, Linux, GitHub Actions, JUnit 5, Mockito, Testcontainers, OpenAPI, Prometheus"/>
 
-Em projetos complementares: React, Angular, TypeScript, Node.js, Thymeleaf, Spring AI, WebSocket e Vaadin.
+Em projetos complementares: React, Angular, TypeScript, Node.js, Thymeleaf, Spring AI, WebSocket e JavaScript (PWA).
 
 ## 🚀 Projetos em destaque
 
@@ -25,10 +25,10 @@ Em projetos complementares: React, Angular, TypeScript, Node.js, Thymeleaf, Spri
 
 <a href="https://github.com/adanwilliamdev/finpay"><img src="assets/finpay.svg" width="400" alt="FinPay: Carteira digital e ledger. Locks otimistas e pessimistas, idempotência e refresh token rotativo para operações seguras."/></a>
 <a href="https://github.com/adanwilliamdev/ticketing-system"><img src="assets/ticketing.svg" width="400" alt="Ticketing System: Reservas sob concorrência. Bloqueio pessimista, lock com Redis, reservas temporárias e pagamentos idempotentes."/></a>
-<a href="https://github.com/adanwilliamdev/baia"><img src="assets/baia.svg" width="400" alt="Baia: API SaaS multi-tenant. Um schema por organização, limites por plano e auditoria transacional."/></a>
+<a href="https://github.com/adanwilliamdev/workbay"><img src="assets/workbay.svg" width="400" alt="Workbay: API SaaS multi-tenant. Um schema por organização, limites por plano e auditoria transacional."/></a>
 <a href="https://github.com/adanwilliamdev/OrbNOC"><img src="assets/orbnoc.svg" width="400" alt="OrbNOC: Monitoramento de redes. Checagens ICMP, TCP, HTTP, SSL e DNS, alertas, SLA e wallboard em tempo real com WebSocket."/></a>
+<a href="https://github.com/adanwilliamdev/riverlog"><img src="assets/riverlog.svg" width="400" alt="RiverLog: broker de mensagens estilo Kafka, do zero em Java 21. Log segmentado, TCP, consumer groups e produtor idempotente."/></a>
 <a href="https://github.com/adanwilliamdev/Burger-Pizza-House"><img src="assets/burger.svg" width="400" alt="Burger &amp; Pizza House: ERP para restaurante. Pedidos, receitas, estoque auditável, pagamentos e caixa integrados."/></a>
-<a href="https://github.com/adanwilliamdev/DevTrilhas"><img src="assets/devtrilhas.svg" width="400" alt="DevTrilhas: Servidor MCP, complementar. Trilhas com quizzes corrigidos no servidor e certificados assinados e verificáveis."/></a>
 
 </div>
 
@@ -37,11 +37,13 @@ Em projetos complementares: React, Angular, TypeScript, Node.js, Thymeleaf, Spri
 
 | Projeto | O que explora | Tecnologias |
 |---|---|---|
+| [DevTrilhas](https://github.com/adanwilliamdev/DevTrilhas) | Servidor MCP de trilhas e certificados | TypeScript, Node.js, MCP |
+| [Goldkeep](https://github.com/adanwilliamdev/goldkeep) | PIX e TED, idempotência e auditoria append-only | Java 21, Spring Boot |
+| [Beacon](https://github.com/adanwilliamdev/beacon) | Monitoramento, incidentes e página de status | Java 21, Spring Boot, React |
 | [Navalha](https://github.com/adanwilliamdev/Navalha) | Gestão de barbearias: agenda, estoque e financeiro | Java 17, Spring Boot, Angular 19 |
 | [Central de Pedidos](https://github.com/adanwilliamdev/itau-java-ai-order-system) | Padrões de projeto e assistente com IA local | Java 25, Spring Boot, Spring AI |
-| [Carranca Bank](https://github.com/adanwilliamdev/carranca-bank) | PIX e TED, idempotência e auditoria append-only | Java 17, Spring Boot |
-| [Farol](https://github.com/adanwilliamdev/farol) | Monitoramento, incidentes e página de status | Java 21, Vaadin |
-| [SVA](https://github.com/adanwilliamdev/sva-platform) | Currículo × vaga com TF-IDF | Java 21, JDBC |
+| [SVA](https://github.com/adanwilliamdev/sva-platform) | Compatibilidade entre currículo e vaga | Java 21, Spring Boot, Angular |
+| [SóMaisUmEp](https://github.com/adanwilliamdev/SoMaisUmEp) | Diário de séries e filmes (PWA) | JavaScript, Vercel, PostgreSQL |
 
 </details>
 
